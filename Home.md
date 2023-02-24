@@ -1,0 +1,57 @@
+Welcome to the connect-your-tribe-squad-page wiki!
+
+# Analyseren
+Ik moest een nieuwe squadpage maken en wij als team kwamen bij elkaar om alle ideeën op te schrijven op een groot blad en uiteindelijk koos iedereen een bepaald onderwerp om daar schetsen over te maken.
+
+
+# Ontwerpen
+Ik heb in totaal 8 schetsen gemaakt en van deze schetsen koos ik 1 met een boek die openklapt en je informatie laat zien.
+Het idee was dat je dus boeken had met de klasgenoten er op en als je daar op zou klikken zou het grote boek opengaan en de informatie tonen van de persoon waar je op hebt geklikt.
+
+Dit is hoe mijn eerste 6 schetsen er uit zagen:
+
+<img width="524" alt="image" src="https://user-images.githubusercontent.com/34092733/221169925-2aaf9358-d823-442a-8ded-b274e1841fdf.png">
+
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/34092733/221170018-bfc317e1-58f4-4e69-b867-0e148a824a60.png">
+
+
+Hieronder zie je nog 2 schetsen en de rechter met het boek koos ik dus voor:
+
+<img width="512" alt="image" src="https://user-images.githubusercontent.com/34092733/221171305-c9d90f55-1f97-4320-8dc4-6c090391eb0f.png">
+
+
+# Bouwen
+Bij het bouwen van de website was ik eerst begonnen met het maken van de for each loop om alle leden te tonen op het scherm. Daarna was ik het boek gaan maken door middel van 2 artikels naast elkaar te zetten in het midden van het scherm. Ik had toen hulp gekregen van Romer en Cyd om te kunnen fixen dat als je op een member van de lijst klikt hij de informatie van die desbetreffende member liet zien in het boek.
+
+Dit is de javascript die ik voor het boek heb gebruikt:
+
+<img width="491" alt="image" src="https://user-images.githubusercontent.com/34092733/221172382-a9d19dd5-5af6-450f-8180-87ef4609b67d.png">
+
+Toen dit geregeld was ging ik ervoor zorgen dat de animatie van het boek werkte. Dit heb ik met keyframes gedaan:
+
+hiermee wordt de eerstvolgende persoon langzaam ingeladen op het scherm:
+
+<img width="265" alt="image" src="https://user-images.githubusercontent.com/34092733/221173170-6dcef6dd-21b6-43e9-9264-2932379de8ee.png">
+
+Hiermee wordt er gezorgd dat de rechter pagina naar links gaat waardoor het lijkt alsof je van pagina switcht:
+
+<img width="301" alt="image" src="https://user-images.githubusercontent.com/34092733/221173489-a671e9e2-aef7-4e1c-9e86-1ff85e3e380e.png">
+
+Ik kan het jammergenoeg niet laten zien dat het werkt omdat er door merge conflicts dingen het niet meer doen.
+
+# Integreren
+Ik heb mijn website live gezet op Cyclic.
+
+# Testen
+De website doet het niet meer omdat er veel merge conflicts waren. Dit kwam omdat er andere teamleden aan de zelfde html en css gingen werken.
+Alleen de styling van de header doet het en je kan alle members zien van verschillende klassen.
+Dit is hoe het er nu uit ziet:
+
+<img width="1419" alt="image" src="https://user-images.githubusercontent.com/34092733/221174240-9f8a8683-4d22-4c2e-bc25-e3c6ab899adc.png">
+
+
+
+
+
+
+
