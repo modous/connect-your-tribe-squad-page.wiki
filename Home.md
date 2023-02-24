@@ -3,6 +3,9 @@ Welcome to the connect-your-tribe-squad-page wiki!
 # Analyseren
 Ik moest een nieuwe squadpage maken en wij als team kwamen bij elkaar om alle ideeën op te schrijven op een groot blad en uiteindelijk koos iedereen een bepaald onderwerp om daar schetsen over te maken. Ik had als onderwerp Hobby's gekozen.
 
+Dit is de lijst met onderwerpen waar je uit kon kiezen:
+
+
 
 # Ontwerpen
 Ik heb in totaal 8 schetsen gemaakt en van deze schetsen koos ik 1 met een boek die openklapt en je informatie laat zien.
