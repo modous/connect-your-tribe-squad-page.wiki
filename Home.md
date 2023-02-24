@@ -5,6 +5,8 @@ Ik moest een nieuwe squadpage maken en wij als team kwamen bij elkaar om alle id
 
 Dit is de lijst met onderwerpen waar je uit kon kiezen:
 
+<img width="514" alt="image" src="https://user-images.githubusercontent.com/34092733/221176935-261fea77-d9fb-4c12-963a-14a8ab3f56a4.png">
+
 
 
 # Ontwerpen
