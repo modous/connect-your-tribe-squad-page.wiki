@@ -1,7 +1,7 @@
 Welcome to the connect-your-tribe-squad-page wiki!
 
 # Analyseren
-Ik moest een nieuwe squadpage maken en wij als team kwamen bij elkaar om alle ideeën op te schrijven op een groot blad en uiteindelijk koos iedereen een bepaald onderwerp om daar schetsen over te maken.
+Ik moest een nieuwe squadpage maken en wij als team kwamen bij elkaar om alle ideeën op te schrijven op een groot blad en uiteindelijk koos iedereen een bepaald onderwerp om daar schetsen over te maken. Ik had als onderwerp Hobby's gekozen.
 
 
 # Ontwerpen
@@ -9,6 +9,8 @@ Ik heb in totaal 8 schetsen gemaakt en van deze schetsen koos ik 1 met een boek 
 Het idee was dat je dus boeken had met de klasgenoten er op en als je daar op zou klikken zou het grote boek opengaan en de informatie tonen van de persoon waar je op hebt geklikt.
 
 Dit is hoe mijn eerste 6 schetsen er uit zagen:
+
+Zoals je ziet zie je veel dingen die te maken hebben met bepaalde hobby's
 
 <img width="524" alt="image" src="https://user-images.githubusercontent.com/34092733/221169925-2aaf9358-d823-442a-8ded-b274e1841fdf.png">
 
