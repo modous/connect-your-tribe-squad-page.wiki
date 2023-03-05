@@ -47,7 +47,10 @@ Hiermee wordt er gezorgd dat de rechter pagina naar links gaat waardoor het lijk
 Ik kan het jammergenoeg niet laten zien dat het werkt omdat er door merge conflicts dingen het niet meer doen.
 
 # Integreren
-Ik heb mijn website live gezet op Cyclic.
+Wij hebben alleen in de main branch gewerkt. Dit zorgde nogal voor veel merge conflicts, die ik uiteindelijk wel heb kunnen oplossen. Ik wil volgende keer in branches werken dit zorgt ervoor dat we de merge conflicts niet meer krijgen.
+
+Ik heb mijn website live gezet op Cyclic. Daarmee kregen wij een random gegenereerde url.
+De website is hier te bekijken: https://joyous-deer-shoulder-pads.cyclic.app/?squad=squad-b-2022
 
 # Testen
 De website doet het niet meer omdat er veel merge conflicts waren. Dit kwam omdat er andere teamleden aan de zelfde html en css gingen werken.
@@ -61,6 +64,8 @@ Update: De website doet het weer(De id's en classes van de members waren niet me
 <img width="1432" alt="image" src="https://user-images.githubusercontent.com/34092733/222954110-8a101c17-c605-4a18-bdf8-11b6c2345ba8.png">
 
 
+Ook heb ik een lighthouse test gedaan, dit was het resultaat:
+<img width="629" alt="image" src="https://user-images.githubusercontent.com/34092733/222954482-dd380a90-65fc-46bb-9e92-ac5bb80c2ab7.png">
 
 
 
