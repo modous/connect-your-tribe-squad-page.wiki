@@ -54,7 +54,11 @@ De website doet het niet meer omdat er veel merge conflicts waren. Dit kwam omda
 Alleen de styling van de header doet het en je kan alle members zien van verschillende klassen.
 Dit is hoe het er nu uit ziet:
 
-<img width="1419" alt="image" src="https://user-images.githubusercontent.com/34092733/221174240-9f8a8683-4d22-4c2e-bc25-e3c6ab899adc.png">
+Update: De website doet het weer(De id's en classes van de members waren niet meegenomen naar de nieuwe buttons)
+<img width="701" alt="image" src="https://user-images.githubusercontent.com/34092733/222954222-595970de-2e82-45f4-8093-1a0c2ab645e5.png">
+
+
+<img width="1432" alt="image" src="https://user-images.githubusercontent.com/34092733/222954110-8a101c17-c605-4a18-bdf8-11b6c2345ba8.png">
 
 
 
